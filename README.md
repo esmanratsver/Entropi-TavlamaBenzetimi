@@ -7,7 +7,7 @@
   * Ezel Sude Sarıoğlu — Öğrenci No: `251108019` — GitHub: https://github.com/ezelsarioglu1-arch/Entropi-TavlamaBenzetimi
 
 ## Algoritma ve Çalışma Özeti
-Bu projede TSPLIB kütüphanesindeki **kroA100** (100 şehir, kanıtlanmış optimum: `21282`) problemi **Tavlama Benzetimi (Simulated Annealing)** algoritması ile çözülmüş; farklı komşuluk yapıları (`swap`, `2-opt`), soğutma çizelgeleri (`geometrik`, `doğrusal`), soğutma çarpanları (`alpha`) ve yeniden ısıtma (`reheat`) ayarları 10'ar koşu ile test edilmiştir. Elde edilen sonuçlar **En Yakın Komşu (NN)**, **NN + 2-opt** ve **Genetik Algoritma (GA)** ile karşılaştırılmıştır[cite: 6].
+Bu projede TSPLIB kütüphanesindeki **kroA100** (100 şehir, kanıtlanmış optimum: `21282`) problemi **Tavlama Benzetimi (Simulated Annealing)** algoritması ile çözülmüş; farklı komşuluk yapıları (`swap`, `2-opt`), soğutma çizelgeleri (`geometrik`, `doğrusal`), soğutma çarpanları (`alpha`) ve yeniden ısıtma (`reheat`) ayarları 10'ar koşu ile test edilmiştir. Elde edilen sonuçlar **En Yakın Komşu (NN)**, **NN + 2-opt** ve **Genetik Algoritma (GA)** ile karşılaştırılmıştır.
 
 ## Kütüphaneler
 * `matplotlib`
